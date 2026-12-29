@@ -9,7 +9,9 @@
 
 ## About me
 
-I build internal web applications at **UEF**, from React interfaces to REST APIs and PostgreSQL queries. I started out testing software as a business analyst intern. That experience still shapes how I write code. Before implementing a feature, I ask who can use it, what should happen when something goes wrong, and how to verify the result.
+I’m a full-stack developer with a particular interest in backend development. I build REST APIs with ASP.NET Core and Node.js, work with PostgreSQL, and connect those APIs to React interfaces.
+
+When I design a feature, I ask what should happen when a user does something unexpected. That helps me spot edge cases early and turn them into tests.
 
 ## Experience
 
