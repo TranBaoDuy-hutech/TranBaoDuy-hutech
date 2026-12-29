@@ -9,9 +9,9 @@
 
 ## About me
 
-I’m a full-stack developer with a particular interest in backend development. I build REST APIs with ASP.NET Core and Node.js, work with PostgreSQL, and connect those APIs to React interfaces.
+I’m a full-stack developer who enjoys backend work. I build REST APIs with ASP.NET Core and Node.js, write SQL queries, and connect React interfaces to those APIs. My background in business analysis and testing helps me turn requirements into business rules and test cases.
 
-When I design a feature, I ask what should happen when a user does something unexpected. That helps me spot edge cases early and turn them into tests.
+My projects also explore mobile apps and interactive 3D experiences. I’ve used Flutter to build booking flows, WebSocket to connect travelers with support staff, and Three.js to let visitors explore landmarks before booking a trip.
 
 ## Experience
 
@@ -24,7 +24,7 @@ I implement business rules in ASP.NET Core and Node.js, connect APIs to React co
 
 I tested user flows against acceptance criteria, documented edge cases and worked with developers to reproduce issues and verify fixes.
 
-## Technologies
+## Technical skills
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/TranBaoDuy-hutech/portfolio-website/main/images/tech/csharp.svg" width="36" alt="csharp"> &nbsp;
@@ -36,12 +36,25 @@ I tested user flows against acceptance criteria, documented edge cases and worke
   <img src="https://raw.githubusercontent.com/TranBaoDuy-hutech/portfolio-website/main/images/tech/react.svg" width="36" alt="react">
 </p>
 
-| Area | Tools I use |
+| Area | Skills and tools |
 | --- | --- |
-| Backend | C#, ASP.NET Core, Node.js, Java, Spring Boot, Python, FastAPI |
-| Frontend & mobile | React, JavaScript, HTML, CSS, Flutter, Dart |
-| Data | PostgreSQL, SQL Server, MySQL, Cloud Firestore |
-| Development workflow | Git, GitHub, GitHub Actions |
+| Backend | C# with ASP.NET Core Web API and MVC, Node.js with Express.js, Java with Spring Boot, Python with Flask and FastAPI, PHP with MVC |
+| Web interfaces | Responsive layouts with HTML, CSS and Bootstrap, JavaScript, React components, 3D rendering with Three.js and WebGL |
+| Mobile | Flutter and Dart, state management with Provider and BLoC, REST API integration |
+| Desktop | C# and Windows Forms for inventory, invoicing and sales reporting |
+| APIs | RESTful API design, WebSocket messaging, API testing with Postman and documentation with Swagger |
+| Databases | SQL queries and data integration with PostgreSQL, SQL Server and MySQL, mobile app data with Cloud Firestore |
+| Applied machine learning | Project work on tour recommendations and real estate price prediction |
+| Design | UI mockups in Figma and visual assets in Canva |
+| Development tools | Visual Studio, VS Code, IntelliJ IDEA and Android Studio |
+| Version control and CI/CD | Git, GitHub branches and pull requests, build and test checks with GitHub Actions |
+
+## Analysis, testing and teamwork
+
+- **Business analysis** — I translate requirements into user flows and acceptance criteria, then check how the application handles edge cases.
+- **Testing and debugging** — I run functional and regression tests, trace issues across the interface, API and database, and verify fixes.
+- **Communication and teamwork** — I document reproducible steps, explain expected and actual behavior, and work with developers to resolve issues.
+- **Organization and self-learning** — I break features into tasks, track follow-up work and learn new tools through projects. I also use Microsoft Office for documentation and reporting.
 
 ## Featured projects
 
