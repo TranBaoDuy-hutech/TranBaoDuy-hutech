@@ -1,7 +1,3 @@
-<a href="https://tranbaoduy-hutech.github.io/portfolio-website/">
-  <img src="https://raw.githubusercontent.com/TranBaoDuy-hutech/portfolio-website/main/images/social-preview.jpg" width="100%" alt="Trần Bảo Duy — Explore my portfolio">
-</a>
-
 <h1 align="center">Trần Bảo Duy</h1>
 <p align="center"><strong>Full-Stack Developer</strong> · Software Engineering · HUTECH</p>
 <p align="center">
