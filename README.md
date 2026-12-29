@@ -9,7 +9,7 @@
 
 ## About me
 
-I’m a **full-stack developer** building web, mobile and desktop apps with .NET, Node.js, React and Flutter. My background in business analysis and testing helps me turn user needs into features and test cases.
+I’m a **full-stack developer** building web, mobile and desktop apps with Java (Spring Boot), .NET, Node.js, React and Flutter. My background in business analysis and testing helps me turn user needs into features and test cases.
 
 ## Experience
 
