@@ -9,9 +9,13 @@
 
 ## About me
 
-I’m a full-stack developer who enjoys backend work. I build REST APIs with ASP.NET Core and Node.js, write SQL queries, and connect React interfaces to those APIs. My background in business analysis and testing helps me turn requirements into business rules and test cases.
+I’m a **full-stack developer** who builds web, mobile and desktop applications. I work across the development cycle, from clarifying business requirements and sketching interfaces in Figma to designing REST APIs, writing SQL queries and testing complete user flows.
 
-My projects also explore mobile apps and interactive 3D experiences. I’ve used Flutter to build booking flows, WebSocket to connect travelers with support staff, and Three.js to let visitors explore landmarks before booking a trip.
+I build responsive interfaces with **React and JavaScript**. For backend development, I use **C# with ASP.NET Core** and **Node.js**. I’ve also built services with Java and Spring Boot, Python and FastAPI, and PHP. I work with PostgreSQL, SQL Server and MySQL, and I’ve used Cloud Firestore in mobile apps.
+
+My projects range from a **Flutter and Dart** booking app with real-time support over WebSocket to a **Three.js** travel site with virtual tours. I’ve also built desktop tools with Windows Forms and explored machine learning for tour recommendations and property price prediction.
+
+My background in **business analysis and testing** shapes how I work with a team. I turn requirements into acceptance criteria, document APIs with Swagger, test them with Postman and verify fixes through regression testing. I use GitHub pull requests to collaborate and GitHub Actions to check builds and tests.
 
 ## Experience
 
