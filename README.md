@@ -9,7 +9,7 @@
 
 ## About me
 
-I’m a **full-stack developer** building web, mobile and desktop apps with Java (Spring Boot), .NET, Node.js, React and Flutter. My background in business analysis and testing helps me turn user needs into features and test cases.
+I’m a **Full-Stack Developer** experienced in web, mobile and desktop development using Java, C#, Python, PHP, JavaScript, Spring Boot, .NET, Node.js, React and Flutter. My skills also include RESTful APIs, databases, CI/CD, business analysis and software testing.
 
 ## Experience
 
